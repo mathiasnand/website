@@ -1,0 +1,392 @@
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #000000;
+    color: #d4af37;
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.forside {
+    padding: 40px 20px;
+}
+
+.logo {
+    width: 500px;
+    max-width: 90%;
+    height: auto;
+    display: block;
+    margin: 0 auto 30px auto;
+}
+
+.slagord {
+    color: #d4af37;
+    font-size: 1.2rem;
+    letter-spacing: 3px;
+    margin-bottom: 50px;
+}
+
+.ikonmeny {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.ikonmeny a,
+.nederste-rad a {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    color: #d4af37;
+    transition: transform 0.3s ease;
+}
+
+.ikonmeny a:hover,
+.nederste-rad a:hover {
+    transform: scale(1.08);
+}
+
+.ikonmeny img,
+.nederste-rad img {
+    width: 70px;
+    height: 70px;
+    object-fit: contain;
+    margin-bottom: 12px;
+}
+
+.ikonmeny span,
+.nederste-rad span {
+    font-size: 0.9rem;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.nederste-rad {
+    display: flex;
+    justify-content: center;
+    gap: 80px;
+    margin-top: 50px;
+}
+
+.aktiv img {
+    border: 3px solid #d4af37;
+    border-radius: 50%;
+    padding: 6px;
+    box-shadow: 0 0 25px rgba(212, 175, 55, 0.8);
+}
+
+.aktiv span {
+    color: white;
+}
+
+.innhold {
+    max-width: 1000px;
+    margin: 50px auto;
+    padding: 0 20px;
+    text-align: left;
+}
+
+.innhold h1 {
+    color: #d4af37;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.prosjektkort {
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 15px;
+    padding: 25px;
+    margin-bottom: 25px;
+}
+
+.prosjektkort h2 {
+    margin-top: 0;
+    color: #d4af37;
+}
+
+.prosjektkort p {
+    color: white;
+    line-height: 1.6;
+}
+
+@media (max-width: 768px) {
+    .logo {
+        width: 320px;
+    }
+
+    .ikonmeny {
+        gap: 25px;
+    }
+
+    .nederste-rad {
+        gap: 50px;
+    }
+
+    .ikonmeny img,
+    .nederste-rad img {
+        width: 55px;
+        height: 55px;
+    }
+
+    .slagord {
+        font-size: 1rem;
+    }
+}
+
+.kontaktseksjon {
+    max-width: 800px;
+    margin: 60px auto;
+    padding: 20px auto;
+    text-align: left;
+    color: #d4af37;
+}
+
+.kontaktseksjon h1,
+.kontaktseksjon p {
+    text-align: center;
+}
+
+.kontaktskjema {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+	max-width: 500px;
+	margin: 0 auto;
+	margin-top: 50px;
+}
+
+.kontaktskjema label {
+    color: #d4af37;
+    font-weight: bold;
+}
+
+.kontaktskjema input,
+.kontaktskjema textarea {
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #d4af37;
+    background: #111;
+    color: white;
+    font-size: 16px;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.kontaktintro {
+	max-width: 700px;
+	margin: 0 auto 30px auto;
+	text-align: center;
+	line-height: 1.5;
+}
+.kontaktskjema button {
+	width: fit-content;
+    padding: 15px 40px;
+	margin: 20px auto 0;
+	display: block;
+
+    background: #d4af37;
+    color: black;
+	border: none;
+	border-radius: 12px;
+
+    font-size: 1rem;
+	font-weight: bold;
+    cursor: pointer;
+	
+	transition: all 0.3s ease;
+	
+}
+
+.kontaktskjema button:hover {
+    background: #f0d77a;
+	transform: translateY(-2px);
+}
+
+.aboutseksjon {
+    max-width: 800px;
+    margin: 20px auto;
+    padding: 20px;
+    color: white;
+    text-align: center;
+}
+
+.aboutseksjon h1 {
+    color: #d4af37;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.aboutintro {
+    color: #f0d77a;
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 40px;
+}
+
+.aboutkort {
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 16px;
+    padding: 25px;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.aboutkort h2 {
+    color: #d4af37;
+    margin-top: 0;
+	margin-bottom: 20px;
+}
+
+.aboutkort p {
+    line-height: 1.6;
+}
+
+/* ===== BOOKS ===== */
+
+.booksseksjon {
+    max-width: 1200px;
+    margin: 10px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.booksseksjon h1 {
+    color: #d4af37;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.booksintro {
+    color: #d4af37;
+    margin-bottom: 50px;
+    line-height: 1.6;
+}
+
+/* 3 × 3-rutenett */
+
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
+/* Bokkort */
+
+.book-card {
+    background: rgba(212, 175, 55, 0.08);
+    border: 1px solid rgba(212, 175, 55, 0.35);
+    border-radius: 18px;
+    padding: 20px;
+    text-decoration: none;
+    color: white;
+
+    transition: all 0.3s ease;
+}
+
+.book-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
+}
+
+/* Bokomslag */
+
+.book-card img {
+    width: 100%;
+    height: 420px;
+    object-fit: contain;
+    border-radius: 12px;
+	margin-bottom: 20px;
+	background: transparent; 
+}
+
+/* Placeholder for bøker uten omslag */
+
+.placeholder-cover {
+    width: 100%;
+    aspect-ratio: 2 / 3;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: rgba(255, 255, 255, 0.05);
+    border: 2px dashed rgba(212, 175, 55, 0.35);
+    border-radius: 12px;
+
+    margin-bottom: 20px;
+
+    color: #d4af37;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+/* Tittel */
+
+.book-card h2 {
+    color: #d4af37;
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+/* Undertittel / sjanger */
+
+.book-card p {
+    color: white;
+    line-height: 1.5;
+}
+
+/* Mobilvisning */
+
+@media (max-width: 900px) {
+
+    .book-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .book-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+.book-cover-large {
+	width: 70%;
+	max-width: 600px;
+	display: block;
+	margin: 40px auto;
+	border-radius: 12px;
+}
+
+.back-button {
+    display: inline-block;
+    margin-top: 40px;
+    padding: 12px 24px;
+
+    background: linear-gradient(135deg, #d4af37, #f0d57a);
+    color: #111;
+
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 12px;
+
+    transition: all 0.3s ease;
+}
+
+.back-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+}

@@ -1,0 +1,8 @@
+{
+	"plugins": ["prettier-plugin-sort-json"],
+	"jsonSortOrder": "alphabetical",
+	"singleQuote": true,
+	"trailingComma": "es5",
+	"semi": false,
+	"printWidth": 100
+}
