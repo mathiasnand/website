@@ -299,6 +299,44 @@ a {
     gap: 35px;
 }
 
+/* ===== ART SUBPAGE GRID (3 rows x 5 columns) ===== */
+
+.art-subgrid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 35px;
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 20px;
+}
+
+/* ===== ART ===== */
+
+.artseksjon {
+    max-width: 1200px;
+    margin: 10px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.artseksjon h1 {
+    color: #d4af37;
+    font-size: 42px;
+    margin-bottom: 25px;
+}
+
+.artintro {
+    color: #d4af37;
+    margin-bottom: 50px;
+    line-height: 1.6;
+}
+
+.art-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+}
+
 /* 3 × 3-rutenett */
 
 .book-grid {
@@ -307,10 +345,11 @@ a {
     gap: 35px;
 }
 
-/* Bokkort / Musikkkort */
+/* Bokkort / Musikkkort / Artkort */
 
 .book-card,
-.music-card {
+.music-card,
+.art-card {
     background: rgba(212, 175, 55, 0.08);
     border: 1px solid rgba(212, 175, 55, 0.35);
     border-radius: 18px;
@@ -322,15 +361,17 @@ a {
 }
 
 .book-card:hover,
-.music-card:hover {
+.music-card:hover,
+.art-card:hover {
     transform: translateY(-8px);
     box-shadow: 0 0 20px rgba(212, 175, 55, 0.35);
 }
 
-/* Bokomslag / Musikkcover */
+/* Bokomslag / Musikkcover / Artcover */
 
 .book-card img,
-.music-card img {
+.music-card img,
+.art-card img {
     width: 100%;
     height: 420px;
     object-fit: contain;
@@ -363,7 +404,8 @@ a {
 /* Tittel */
 
 .book-card h2,
-.music-card h2 {
+.music-card h2,
+.art-card h2 {
     color: #d4af37;
     font-size: 22px;
     margin-bottom: 10px;
@@ -372,7 +414,8 @@ a {
 /* Undertittel / sjanger */
 
 .book-card p,
-.music-card p {
+.music-card p,
+.art-card p {
     color: white;
     line-height: 1.5;
 }
@@ -389,6 +432,14 @@ a {
         grid-template-columns: repeat(2, 1fr);
     }
 
+    .art-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .art-subgrid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+
 }
 
 @media (max-width: 600px) {
@@ -399,6 +450,14 @@ a {
 
     .music-grid {
         grid-template-columns: 1fr;
+    }
+
+    .art-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .art-subgrid {
+        grid-template-columns: repeat(2, 1fr);
     }
 
 }
