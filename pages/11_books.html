@@ -2,141 +2,199 @@
 <html lang="no">
 
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>Books | MaNiAn Productions</title>
-	<link rel="stylesheet" href="../css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Utforsk bøker, romaner, barnebøker og tegneserieprosjekter fra MaNiAn Productions.">
+    <title>Bøker – MaNiAn Productions</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body class="home-page books-page">
 
-	<main class="forside">
+    <header class="site-header">
+        <a href="../0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
+        </a>
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="10_about.html">Om</a>
+            <a href="10_contact.html">Kontakt</a>
+        </nav>
+        <nav class="language-switch" aria-label="Velg språk">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active"
+                role="img" aria-label="Norsk – aktivt språk"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <a href="../en/pages/11_books.html" class="language-switch__flag language-switch__flag--gb"
+                aria-label="View this page in English"></a>
+        </nav>
+    </header>
 
-		<a href="../0_main.html">
-			<img src="../images/logo.jpeg" alt="MaNiAn Productions logo" class="logo">
-		</a>
+    <main class="books-main">
+        <header class="books-hero">
+            <a href="../0_main.html#fagomrader" class="about-back">
+                <span aria-hidden="true">←</span> Tilbake til dørene
+            </a>
+            <p class="section-kicker">Bøker</p>
+            <h1>Historier i mange former.</h1>
+            <p>
+                Fra psykologisk krim og tidsreiser til barnebøker og humor.
+                Her finner du et kuratert utvalg av bok- og tegneserieprosjektene
+                under MaNiAn Productions.
+            </p>
+        </header>
 
-		<p class="slagord">FROM IMAGINATION TO REALITY</p>
+        <section class="book-category" aria-labelledby="crime-heading">
+            <header class="book-category__heading">
+                <span>01</span>
+                <div>
+                    <p class="about-path__label">For voksne og unge voksne</p>
+                    <h2 id="crime-heading">Krim, spenning og romaner</h2>
+                </div>
+            </header>
 
-		<nav class="ikonmeny">
+            <div class="books-grid">
+                <a href="211_altvann.html" class="books-card">
+                    <img src="../images/altvann.png" alt="Omslaget til Alt vann finner veien hjem">
+                    <div>
+                        <p>Psykologisk krimroman</p>
+                        <h3>Alt vann finner veien hjem</h3>
+                    </div>
+                </a>
 
-			<a href="11_books.html" class="aktiv">
-				<img src="../images/book-icon.jpeg" alt="Books">
-				<span>BOOKS</span>
-			</a>
+                <a href="212_tidsvokteren.html" class="books-card">
+                    <img src="../images/tidsvokteren.jfif" alt="Omslaget til Tidsvokteren">
+                    <div>
+                        <p>Historisk tidsreisethriller</p>
+                        <h3>Tidsvokteren</h3>
+                    </div>
+                </a>
 
-			<a href="12_art.html">
-				<img src="../images/art-icon.jpeg" alt="Art">
-				<span>ART</span>
-			</a>
+                <a href="213_chimera.html" class="books-card">
+                    <div class="books-card__placeholder books-card__placeholder--chimera"
+                        aria-label="Omslaget til Chimera er under utvikling">
+                        <span class="books-card__placeholder-mark" aria-hidden="true">C</span>
+                        <strong>Chimera</strong>
+                        <small>Omslag under utvikling</small>
+                    </div>
+                    <div>
+                        <p>Science fiction-thriller</p>
+                        <h3>Chimera</h3>
+                    </div>
+                </a>
 
-			<a href="13_music.html">
-				<img src="../images/music-icon.jpeg" alt="Music">
-				<span>MUSIC</span>
-			</a>
+                <a href="214_skyggearv.html" class="books-card">
+                    <img src="../images/skyggearv.png" alt="Omslaget til Skyggearv">
+                    <div>
+                        <p>Historisk mysterium</p>
+                        <h3>Skyggearv</h3>
+                    </div>
+                </a>
 
-			<a href="14_games.html">
-				<img src="../images/game-icon.jpeg" alt="Games">
-				<span>GAMES</span>
-			</a>
+            </div>
+        </section>
 
-			<a href="15_films.html">
-				<img src="../images/film-icon.jpeg" alt="Films">
-				<span>FILMS</span>
-			</a>
+        <section class="book-category" aria-labelledby="children-heading">
+            <header class="book-category__heading">
+                <span>02</span>
+                <div>
+                    <p class="about-path__label">For yngre lesere</p>
+                    <h2 id="children-heading">Barnebøker</h2>
+                </div>
+            </header>
 
-		</nav>
+            <div class="books-grid">
+                <a href="215_haltepinken.html" class="books-card">
+                    <div class="books-card__placeholder" aria-label="Omslaget til Haltepinken og Hinkepalten er under utvikling">
+                        <span>Haltepinken og Hinkepalten</span>
+                    </div>
+                    <div>
+                        <p>Fargerikt barnebokeventyr</p>
+                        <h3>Haltepinken og Hinkepalten</h3>
+                    </div>
+                </a>
 
-		<section class="booksseksjon">
+                <a href="16_universes.html" class="books-card">
+                    <div class="books-card__placeholder books-card__placeholder--long"
+                        aria-label="Omslaget til Fordøyelsesparken er under utvikling">
+                        <span>Fordøyelsesparken</span>
+                    </div>
+                    <div>
+                        <p>Lærerikt barnebokunivers</p>
+                        <h3>Fordøyelsesparken</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
 
-			<h1>Books & Comics</h1>
+        <section class="book-category" aria-labelledby="humour-heading">
+            <header class="book-category__heading">
+                <span>03</span>
+                <div>
+                    <p class="about-path__label">Humoristiske prosjekter</p>
+                    <h2 id="humour-heading">Humor og tegneserier</h2>
+                </div>
+            </header>
 
-			<p class="booksintro">
-				Stories, mysteries and worlds waiting to be discovered.
-			</p>
+            <div class="books-grid">
+                <a href="217_kommunehuset.html" class="books-card">
+                    <div class="books-card__placeholder" aria-hidden="true">
+                        <span>Kommunehuset</span>
+                    </div>
+                    <div>
+                        <p>Humoristisk tegneserie</p>
+                        <h3>Kommunehuset</h3>
+                    </div>
+                </a>
 
-			<div class="book-grid">
+                <a href="218_skap.html" class="books-card">
+                    <div class="books-card__placeholder" aria-hidden="true">
+                        <span>Skap</span>
+                    </div>
+                    <div>
+                        <p>Humorprosjekt under utvikling</p>
+                        <h3>Skap</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
 
-				<a href="211_altvann.html" class="book-card">
-					<img src="../images/altvann.png" alt="Alt vann finner veien hjem">
-					<h2>Alt vann finner veien hjem</h2>
-					<p>Crime novel / Psychological thriller</p>
-				</a>
+        <section class="book-category" aria-labelledby="nonfiction-heading">
+            <header class="book-category__heading">
+                <span>04</span>
+                <div>
+                    <p class="about-path__label">Virkelighet og dokumentasjon</p>
+                    <h2 id="nonfiction-heading">Faktabøker og dokumentariske prosjekter</h2>
+                </div>
+            </header>
 
-				<a href="212_tidsvokteren.html" class="book-card">
-					<img src="../images/tidsvokteren.jfif" alt="Tidsvokteren">
-					<h2>Tidsvokteren</h2>
-					<p>Time-travel thriller</p>
-				</a>
+            <div class="books-grid">
+                <a href="216_utenavsender.html" class="books-card">
+                    <div class="books-card__placeholder" aria-hidden="true">
+                        <span>Uten avsender</span>
+                    </div>
+                    <div>
+                        <p>Tekst i det offentlige rom</p>
+                        <h3>Uten avsender</h3>
+                    </div>
+                </a>
+            </div>
+        </section>
+    </main>
 
-				<a href="213_chimera.html" class="book-card">
-					<img src="../images/chimera.png" alt="Chimera">
-					<h2>Chimera</h2>
-					<p>Sci-fi thriller</p>
-				</a>
-
-				<a href="214_skyggearv.html" class="book-card">
-					<img src="../images/skyggearv.png" alt="Skyggearv">
-					<h2>Skyggearv</h2>
-					<p>Historical mystery / Dual timeline</p>
-				</a>
-
-				<a href="215_haltepinken.html" class="book-card">
-					<img src="../images/haltepinken.png" alt="Haltepinken og Hinkepalten">
-					<h2>Haltepinken og Hinkepalten</h2>
-					<p>Children's fantasy adventure</p>
-				</a>
-
-				<a href="#" class="book-card">
-					<div class="placeholder-cover">
-						<span>Uten avsender</span>
-					</div>
-					<h2>Uten avsender</h2>
-					<p>A new story is waiting to be told.</p>
-				</a>
-
-				<a href="217_kommunehuset.html" class="book-card">
-					<div class="placeholder-cover">
-						<span>Kommunehuset</span>
-					</div>
-					<h2>Kommunehuset</h2>
-					<p>A new story is waiting to be told.</p>
-				</a>
-
-				<a href="#" class="book-card">
-					<div class="placeholder-cover">
-						<span>COMING SOON</span>
-					</div>
-					<h2>Future Project</h2>
-					<p>A new story is waiting to be told.</p>
-				</a>
-
-				<a href="#" class="book-card">
-					<div class="placeholder-cover">
-						<span>COMING SOON</span>
-					</div>
-					<h2>Future Project</h2>
-					<p>A new story is waiting to be told.</p>
-				</a>
-
-			</div>
-
-		</section>
-
-		<nav class="nederste-rad">
-
-			<a href="10_about.html">
-				<img src="../images/about-icon.jpeg" alt="About">
-				<span>ABOUT</span>
-			</a>
-			<a href="10_contact.html">
-				<img src="../images/contact-icon.jpeg" alt="Contact">
-				<span>CONTACT</span>
-			</a>
-
-		</nav>
-
-	</main>
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="10_about.html">Om</a>
+                <a href="10_contact.html">Kontakt</a>
+            </nav>
+        </div>
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
 
 </body>
 

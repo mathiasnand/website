@@ -2,67 +2,114 @@
 <html lang="no">
 
 <head>
-	<meta charset="UTF-8">
-	<meta name="viewport" content="width=device-width, initial-scale=1.0">
-	<title>MaNiAn Productions</title>
-
-	<link rel="stylesheet" href="../css/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Film- og TV-prosjekter under utvikling hos MaNiAn Productions.">
+    <title>Film &amp; TV – MaNiAn Productions</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body class="home-page screen-page">
 
-	<main class="forside">
-		<a href="../0_main.html">
-			<img src="../images/logo.jpeg" alt="MaNiAn Productions logo" class="logo">
-		</a>
+    <header class="site-header">
+        <a href="../0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
+        </a>
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="10_about.html">Om</a>
+            <a href="10_contact.html">Kontakt</a>
+        </nav>
+        <nav class="language-switch" aria-label="Velg språk">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active"
+                role="img" aria-label="Norsk – aktivt språk"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <a href="../en/pages/15_films.html" class="language-switch__flag language-switch__flag--gb"
+                aria-label="View this page in English"></a>
+        </nav>
+    </header>
 
-		<!-- Øverste rad -->
-		<nav class="ikonmeny">
+    <main class="screen-main">
+        <header class="screen-hero">
+            <a href="../0_main.html#fagomrader" class="about-back">
+                <span aria-hidden="true">←</span> Tilbake til dørene
+            </a>
+            <p class="section-kicker">Film &amp; TV</p>
+            <h1>Historier i bevegelse.</h1>
+            <p>
+                Et utviklingsrom for spillefilmer, serier, dokumentarer og
+                framtidige produksjoner der idéene får et visuelt liv.
+            </p>
+        </header>
 
-			<a href="11_books.html">
-				<img src="../images/book-icon.jpeg" alt="Books">
-				<span>BOOKS</span>
-			</a>
+        <section class="screen-category" aria-labelledby="features-heading">
+            <header class="screen-category__heading">
+                <span>01</span>
+                <div>
+                    <p class="about-path__label">Langformat</p>
+                    <h2 id="features-heading">Spillefilm</h2>
+                </div>
+            </header>
 
-			<a href="12_art.html">
-				<img src="../images/art-icon.jpeg" alt="Art">
-				<span>ART</span>
-			</a>
+            <article class="screen-project">
+                <div class="screen-project__visual" aria-hidden="true">
+                    <span>TP</span>
+                    <i></i>
+                </div>
+                <div class="screen-project__content">
+                    <div class="screen-project__meta">
+                        <span>Spillefilm</span>
+                        <span>Under utvikling</span>
+                    </div>
+                    <h3>The Great Ponzi</h3>
+                    <p>
+                        Et historisk filmprosjekt om Charles Ponzi – mannen bak
+                        navnet som ble synonymt med en av historiens mest berømte
+                        svindelmetoder.
+                    </p>
+                    <p class="screen-project__note">
+                        Originaltittelen beholdes på både norsk og engelsk.
+                    </p>
+                </div>
+            </article>
 
-			<a href="13_music.html">
-				<img src="../images/music-icon.jpeg" alt="Music">
-				<span>MUSIC</span>
-			</a>
+            <article class="screen-project">
+                <div class="screen-project__visual screen-project__visual--baracus" aria-hidden="true">
+                    <span>BB</span>
+                    <i></i>
+                </div>
+                <div class="screen-project__content">
+                    <div class="screen-project__meta">
+                        <span>Spillefilm</span>
+                        <span>Under utvikling</span>
+                    </div>
+                    <h3>Baracus or Bust</h3>
+                    <p>
+                        Et filmprosjekt om to irske gutter, utviklet som en
+                        spillefilm under MaNiAn Productions.
+                    </p>
+                    <p class="screen-project__note">
+                        Foreløpig arbeidstittel.
+                    </p>
+                </div>
+            </article>
+        </section>
+    </main>
 
-			<a href="14_games.html">
-				<img src="../images/game-icon.jpeg" alt="Games">
-				<span>GAMES</span>
-			</a>
-
-			<a href="15_films.html" class="aktiv">
-				<img src="../images/film-icon.jpeg" alt="Films">
-				<span>FILMS</span>
-			</a>
-
-		</nav>
-
-		<!-- Nederste rad -->
-		<nav class="nederste-rad">
-
-			<a href="10_about.html">
-				<img src="../images/about-icon.jpeg" alt="About">
-				<span>ABOUT</span>
-			</a>
-
-
-			<a href="10_contact.html">
-				<img src="../images/contact-icon.jpeg" alt="Contact">
-				<span>CONTACT</span>
-			</a>
-
-		</nav>
-
-	</main>
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="10_about.html">Om</a>
+                <a href="10_contact.html">Kontakt</a>
+            </nav>
+        </div>
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
 
 </body>
 

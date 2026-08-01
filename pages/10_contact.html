@@ -4,86 +4,105 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MaNiAn Productions</title>
+    <meta name="description" content="Kontakt MaNiAn Productions om prosjekter og samarbeid.">
+    <title>Kontakt – MaNiAn Productions</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body class="home-page contact-page-new">
 
-    <main class="forside">
+    <header class="site-header">
+        <a href="../0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
+        </a>
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="10_about.html">Om</a>
+            <a href="10_contact.html" aria-current="page">Kontakt</a>
+        </nav>
+        <nav class="language-switch" aria-label="Velg språk">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active"
+                role="img" aria-label="Norsk – aktivt språk"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <a href="../en/pages/10_contact.html" class="language-switch__flag language-switch__flag--gb"
+                aria-label="View this page in English"></a>
+        </nav>
+    </header>
 
-        <a href="../0_main.html">
-            <img src="../images/logo.jpeg" alt="MaNiAn Productions logo" class="logo">
+    <main class="contact-main-new">
+        <a href="../0_main.html" class="about-back">
+            <span aria-hidden="true">←</span> Tilbake til forsiden
         </a>
 
-        <!-- Ovrig rad -->
-        <nav class="ikonmeny">
-
-            <a href="11_books.html">
-                <img src="../images/book-icon.jpeg" alt="Books">
-                <span>BOOKS</span>
-            </a>
-
-            <a href="12_art.html">
-                <img src="../images/art-icon.jpeg" alt="Art">
-                <span>ART</span>
-            </a>
-
-            <a href="13_music.html">
-                <img src="../images/music-icon.jpeg" alt="Music">
-                <span>MUSIC</span>
-            </a>
-
-            <a href="14_games.html">
-                <img src="../images/game-icon.jpeg" alt="Games">
-                <span>GAMES</span>
-            </a>
-
-            <a href="15_films.html">
-                <img src="../images/film-icon.jpeg" alt="Films">
-                <span>FILMS</span>
-            </a>
-
-        </nav>
-
-        <section class="kontaktseksjon">
-            <h1>Contact</h1>
-            <p class="kontaktintro">
-                Have a question, an idea, or a project in mind? <br>
-                I would love to hear from you. <br>
-                Let us bring imagination to reality - together.<br>
+        <section class="contact-hero-new" aria-labelledby="contact-title">
+            <p class="section-kicker">Kontakt</p>
+            <h1 id="contact-title">La oss skape noe sammen.</h1>
+            <p>
+                MaNiAn Productions er åpent for samtaler med forlag,
+                film- og TV-selskaper, spillselskaper og andre kreative samarbeidspartnere.
             </p>
-
-            <form class="kontaktskjema">
-                <label for="navn">Name</label>
-                <input type="text" id="name" name="name" placeholder="Your name">
-
-                <label for="epost">Email</label>
-                <input type="email" id="email" name="epost" placeholder="your@email.com">
-
-                <label for="melding">Message</label>
-                <textarea id="message" name="message" rows="6" placeholder="Write your message here"></textarea>
-
-                <button type="submit">Get in Touch</button>
-            </form>
         </section>
 
-        <!-- Nederste rad -->
-        <nav class="nederste-rad">
+        <section class="contact-layout" aria-label="Kontakt og samarbeidsområder">
+            <div class="contact-channel">
+                <p class="section-kicker">Direkte kontakt</p>
+                <h2>Kontaktkanal kommer</h2>
+                <p>
+                    Offisiell kontaktinformasjon kobles til her før nettstedet publiseres.
+                    Da vil besøkende kunne ta direkte kontakt om aktuelle prosjekter og samarbeid.
+                </p>
+                <span class="contact-status">Klargjøres før lansering</span>
+            </div>
 
-            <a href="10_about.html">
-                <img src="../images/about-icon.jpeg" alt="About">
-                <span>ABOUT</span>
-            </a>
-
-            <a href="10_contact.html" class="aktiv">
-                <img src="../images/contact-icon.jpeg" alt="Contact">
-                <span>CONTACT</span>
-            </a>
-
-        </nav>
-
+            <div class="contact-interests">
+                <p class="section-kicker">Aktuelle henvendelser</p>
+                <ul>
+                    <li>
+                        <span>01</span>
+                        <div>
+                            <strong>Bøker og utgivelser</strong>
+                            <p>Forlag, redaksjonelle samarbeid og publisering.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span>02</span>
+                        <div>
+                            <strong>Film, TV og spill</strong>
+                            <p>Utvikling, produksjon og tilpasning av originale konsepter.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span>03</span>
+                        <div>
+                            <strong>Kunst og kreative samarbeid</strong>
+                            <p>Fotografi, visuelle uttrykk og tverrfaglige prosjekter.</p>
+                        </div>
+                    </li>
+                    <li>
+                        <span>04</span>
+                        <div>
+                            <strong>Andre henvendelser</strong>
+                            <p>Presse, presentasjoner og nye samarbeidsmuligheter.</p>
+                        </div>
+                    </li>
+                </ul>
+            </div>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="10_about.html">Om</a>
+                <a href="10_contact.html" aria-current="page">Kontakt</a>
+            </nav>
+        </div>
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
 
 </body>
 

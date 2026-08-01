@@ -4,101 +4,87 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MaNiAn Productions</title>
+    <meta name="description" content="Bli kjent med MaNiAn Productions og skaperen Mathias Andersen.">
+    <title>Om – MaNiAn Productions</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body class="home-page about-page">
 
-    <main class="forside">
-
-        <a href="../0_main.html">
-            <img src="../images/logo.jpeg" alt="MaNiAn Productions logo" class="logo">
+    <header class="site-header">
+        <a href="../0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
         </a>
 
-        <!-- Ovrig rad -->
-        <nav class="ikonmeny">
-
-            <a href="11_books.html">
-                <img src="../images/book-icon.jpeg" alt="Books">
-                <span>BOOKS</span>
-            </a>
-
-            <a href="12_art.html">
-                <img src="../images/art-icon.jpeg" alt="Art">
-                <span>ART</span>
-            </a>
-
-            <a href="13_music.html">
-                <img src="../images/music-icon.jpeg" alt="Music">
-                <span>MUSIC</span>
-            </a>
-
-            <a href="14_games.html">
-                <img src="../images/game-icon.jpeg" alt="Games">
-                <span>GAMES</span>
-            </a>
-
-            <a href="15_films.html">
-                <img src="../images/film-icon.jpeg" alt="Films">
-                <span>FILMS</span>
-            </a>
-
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="10_about.html" aria-current="page">Om</a>
+            <a href="10_contact.html">Kontakt</a>
         </nav>
 
-        <section class="aboutseksjon">
-            <h1>About</h1>
+        <nav class="language-switch" aria-label="Velg språk">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active"
+                role="img" aria-label="Norsk – aktivt språk"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <a href="../en/pages/10_about.html" class="language-switch__flag language-switch__flag--gb"
+                aria-label="View this page in English"></a>
+        </nav>
+    </header>
 
-            <p class="aboutintro">
-                MaNiAn Productions is a creative universe by Mathias Andersen.<br>
-                A home for stories, music, art, games and cinematic ideas.<br>
-                From imagination to reality.
+    <main class="about-landing">
+        <header class="about-landing__intro">
+            <p class="section-kicker">Om</p>
+            <h1>To historier.<br>Ett kreativt hjem.</h1>
+            <p>
+                Bli kjent med idéen bak MaNiAn Productions
+                og mennesket som skaper universene.
             </p>
+        </header>
 
-            <div class="aboutkort">
-                <h2>What is MaNiAn Productions?</h2>
-                <p>
-                    MaNiAn Productions brings together different creative projects under one name.
-                    It is a place for books, visual concepts, music, game ideas and film projects --
-                    all connected by storytelling, imagination and emotion.
-                </p>
-            </div>
-
-            <div class="aboutkort">
-                <h2>The vision</h2>
-                <p>
-                    Every idea begins as a small spark -- a character, a melody, an image, a mystery
-                    or a world waiting to be explored. The goal is to shape those ideas into something
-                    that can inspire, entertain and connect with others.
-                </p>
-            </div>
-
-            <div class="aboutkort">
-                <h2>The creator</h2>
-                <p>
-                    MaNiAn Productions was created by Mathias Andersen as a home for his creative work --
-                    from crime novels and children stories to music lyrics, visual design and future
-                    film and game concepts.
-                </p>
-            </div>
-        </section>
-
-        <!-- Nederste rad -->
-        <nav class="nederste-rad">
-
-            <a href="10_about.html" class="aktiv">
-                <img src="../images/about-icon.jpeg" alt="About">
-                <span>ABOUT</span>
+        <div class="about-paths">
+            <a href="101_about_manian.html" class="about-path">
+                <span class="about-path__number">01</span>
+                <div>
+                    <p class="about-path__label">Prosjektet</p>
+                    <h2>Om MaNiAn Productions</h2>
+                    <p>
+                        Historien om hvordan små idéer fikk et felles kreativt hjem
+                        og begynte å vokse til større universer.
+                    </p>
+                </div>
+                <span class="about-path__link">Les historien <b aria-hidden="true">→</b></span>
             </a>
 
-            <a href="10_contact.html">
-                <img src="../images/contact-icon.jpeg" alt="Contact">
-                <span>CONTACT</span>
+            <a href="102_about_creator.html" class="about-path">
+                <span class="about-path__number">02</span>
+                <div>
+                    <p class="about-path__label">Skaperen</p>
+                    <h2>Om Mathias Andersen</h2>
+                    <p>
+                        Møt forfatteren, låtskriveren, fotografen og den kreative
+                        drivkraften bak MaNiAn Productions.
+                    </p>
+                </div>
+                <span class="about-path__link">Møt skaperen <b aria-hidden="true">→</b></span>
             </a>
-
-        </nav>
-
+        </div>
     </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="10_about.html" aria-current="page">Om</a>
+                <a href="10_contact.html">Kontakt</a>
+            </nav>
+        </div>
+
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
 
 </body>
 

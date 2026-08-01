@@ -2,22 +2,108 @@
 <html lang="no">
 
 <head>
-    <link rel="stylesheet" href="../css/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kommunehuset | MaNiAn Productions</title>
+    <meta name="description" content="Kommunehuset – en humoristisk tegneserie av Mathias Andersen.">
+    <title>Kommunehuset – MaNiAn Productions</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
-    <h1>Kommunehuset</h1>
-    <p>Roman av Mathias Andersen</p>
-    <p>En historie som utspiller seg i et gammelt kommunehus<br>hvor veggene bærer på flere hemmeligheter enn noen aner.
-    </p>
-    <div class="placeholder-cover"
-        style="width:70%;max-width:600px;margin:40px auto;aspect-ratio:2/3;display:flex;align-items:center;justify-content:center;background:rgba(255,255,255,0.05);border:2px dashed rgba(212,175,55,0.35);border-radius:12px;color:#d4af37;font-weight:bold;letter-spacing:2px;">
-        <span>Kommunehuset</span>
-    </div>
-    <p><a href="11_books.html" class="back-button">← Back to Books</a></p>
+<body class="home-page book-detail-page">
+
+    <header class="site-header">
+        <a href="../0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
+        </a>
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="10_about.html">Om</a>
+            <a href="10_contact.html">Kontakt</a>
+        </nav>
+        <button class="language-switch" type="button" title="Engelsk versjon kommer senere"
+            aria-label="Bytt fra norsk til engelsk – engelsk versjon kommer senere">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active" aria-hidden="true"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <span class="language-switch__flag language-switch__flag--gb" aria-hidden="true"></span>
+        </button>
+    </header>
+
+    <main class="book-detail-main">
+        <a href="11_books.html" class="about-back">
+            <span aria-hidden="true">←</span> Tilbake til Bøker
+        </a>
+
+        <article class="book-detail">
+            <div class="book-detail__cover">
+                <div class="book-detail__placeholder" aria-label="Omslaget til Kommunehuset er under utvikling">
+                    <span class="book-detail__placeholder-mark">K</span>
+                    <strong>Kommunehuset</strong>
+                    <small>Omslag under utvikling</small>
+                </div>
+            </div>
+
+            <div class="book-detail__content">
+                <div class="book-detail__meta">
+                    <span>Humoristisk tegneserie</span>
+                    <span>Under utvikling</span>
+                </div>
+
+                <h1>Kommunehuset</h1>
+                <p class="book-detail__author">Av Mathias Andersen</p>
+
+                <p class="book-detail__lead">
+                    Velkommen til Norges<br>
+                    mest dysfunksjonelle kommune.
+                </p>
+
+                <div class="book-detail__facts">
+                    <div>
+                        <span>Originalspråk</span>
+                        <strong>Norsk</strong>
+                    </div>
+                    <div>
+                        <span>Uttrykk</span>
+                        <strong>Humor, satire og ordspill</strong>
+                    </div>
+                    <div>
+                        <span>Format</span>
+                        <strong>Tegneserie</strong>
+                    </div>
+                </div>
+
+                <section class="book-detail__blurb" aria-labelledby="kommunehuset-blurb-title">
+                    <p class="section-kicker">Om prosjektet</p>
+                    <h2 id="kommunehuset-blurb-title">Når hver arbeidsdag blir en sak</h2>
+                    <p>
+                        En humoristisk tegneserie fra Norges mest dysfunksjonelle kommune.
+                    </p>
+                    <p>
+                        På Kommunehuset møtes ordspill, misforståelser og særegne karakterer
+                        i et arbeidsmiljø der selv de enkleste sakene kan utvikle seg til fullstendig kaos.
+                    </p>
+                </section>
+
+                <p class="book-detail__note">
+                    Figurer, historier og visuell utforming utvikles videre før prosjektet publiseres.
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="10_about.html">Om</a>
+                <a href="10_contact.html">Kontakt</a>
+            </nav>
+        </div>
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
+
 </body>
 
 </html>

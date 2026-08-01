@@ -4,117 +4,128 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MaNiAn Productions</title>
+    <meta name="description"
+        content="Utforsk musikkprosjekter fra MaNiAn Productions, blant annet In My Head.">
+    <title>Musikk – MaNiAn Productions</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body class="home-page music-page-new">
 
-    <main class="forside">
-
-        <a href="../0_main.html">
-            <img src="../images/logo.jpeg" alt="MaNiAn Productions logo" class="logo">
+    <header class="site-header">
+        <a href="../0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
         </a>
-
-        <!-- Øverste rad -->
-        <nav class="ikonmeny">
-
-            <a href="11_books.html">
-                <img src="../images/book-icon.jpeg" alt="Books">
-                <span>BOOKS</span>
-            </a>
-
-            <a href="12_art.html">
-                <img src="../images/art-icon.jpeg" alt="Art">
-                <span>ART</span>
-            </a>
-
-            <a href="13_music.html" class="aktiv">
-                <img src="../images/music-icon.jpeg" alt="Music">
-                <span>MUSIC</span>
-            </a>
-
-            <a href="14_games.html">
-                <img src="../images/game-icon.jpeg" alt="Games">
-                <span>GAMES</span>
-            </a>
-
-            <a href="15_films.html">
-                <img src="../images/film-icon.jpeg" alt="Films">
-                <span>FILMS</span>
-            </a>
-
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="10_about.html">Om</a>
+            <a href="10_contact.html">Kontakt</a>
         </nav>
+        <nav class="language-switch" aria-label="Velg språk">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active"
+                role="img" aria-label="Norsk – aktivt språk"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <a href="../en/pages/13_music.html" class="language-switch__flag language-switch__flag--gb"
+                aria-label="View this page in English"></a>
+        </nav>
+    </header>
 
-        <section class="musikkseksjon">
-
-            <h1>Music</h1>
-
-            <p class="musicintro">
-                In My Head is a collection of stories about growing up, falling apart, falling in love, and finding your
-                way back to yourself. Honest, vulnerable and hopeful, these songs invite listeners into the quiet places
-                we rarely share with the world.
-                Through themes of identity, mental health, love, loss and resilience, the music reflects the thoughts we
-                carry, the battles we fight in silence, and the hope that keeps us moving forward. Because none of us
-                are ever truly alone in what we feel.
+    <main class="music-main-new">
+        <header class="music-hero-new">
+            <a href="../0_main.html#fagomrader" class="about-back">
+                <span aria-hidden="true">←</span> Tilbake til dørene
+            </a>
+            <p class="section-kicker">Musikk</p>
+            <h1>Historier mellom linjene.</h1>
+            <p>
+                Sanger om identitet, kjærlighet, psykisk helse, tap og håp –
+                fortalt gjennom personlige tekster og følelser som ofte er
+                vanskeligere å si høyt.
             </p>
+        </header>
 
-            <div class="music-grid">
-
-                <a href="231_inmyhead.html" class="music-card">
-                    <img src="../images/volume1.jpeg" alt="In My Head">
-                    <h2>The weight of becoming</h2>
-                    <p>
-                        • Bullet 1<br>
-                        • Bullet 2<br>
-                        • Bullet 3<br>
-                        • Bullet 4<br>
-                        • Bullet 5<br>
-                        • Bullet 6<br>
-                        • Bullet 7<br>
-                        • Bullet 8<br>
-                        • Bullet 9<br>
-                        • Bullet 10
-                    </p>
-                </a>
-
-                <a href="#" class="music-card">
-                    <img src="../images/volume2.jpeg" alt="In My Head">
-                    <h2>Open hearts & hard lessons</h2>
-                    <p>
-                        • Bullet 1<br>
-                        • Bullet 2<br>
-                        • Bullet 3<br>
-                        • Bullet 4<br>
-                        • Bullet 5<br>
-                        • Bullet 6<br>
-                        • Bullet 7<br>
-                        • Bullet 8<br>
-                        • Bullet 9<br>
-                        • Bullet 10
-                    </p>
-                </a>
-
+        <section class="music-feature" aria-labelledby="in-my-head-heading">
+            <div class="music-feature__cover">
+                <img src="../images/inmyhead.png" alt="Omslaget til musikkprosjektet In My Head">
             </div>
 
+            <div class="music-feature__content">
+                <p class="about-path__label">Musikkprosjekt</p>
+                <h2 id="in-my-head-heading">In My Head</h2>
+                <p>
+                    En samling sanger om å vokse opp, falle fra hverandre,
+                    forelske seg og finne veien tilbake til seg selv.
+                    Ærlig, sårbart og håpefullt.
+                </p>
+            </div>
         </section>
 
-        <!-- Nederste rad -->
-        <nav class="nederste-rad">
+        <section class="music-volumes" aria-labelledby="volumes-heading">
+            <header class="music-volumes__heading">
+                <span>01</span>
+                <div>
+                    <p class="about-path__label">In My Head</p>
+                    <h2 id="volumes-heading">Volumer</h2>
+                </div>
+            </header>
 
-            <a href="10_about.html">
-                <img src="../images/about-icon.jpeg" alt="About">
-                <span>ABOUT</span>
-            </a>
+            <div class="music-volume-grid">
+                <article class="music-volume-card">
+                    <img src="../images/volume1.jpeg" alt="Omslaget til The weight of becoming">
+                    <div>
+                        <p>Volume I</p>
+                        <h3>The weight of becoming</h3>
+                        <ol class="track-list" aria-label="Foreløpig sporliste for The weight of becoming">
+                            <li><span>01</span><span>Sangtittel kommer</span></li>
+                            <li><span>02</span><span>Sangtittel kommer</span></li>
+                            <li><span>03</span><span>Sangtittel kommer</span></li>
+                            <li><span>04</span><span>Sangtittel kommer</span></li>
+                            <li><span>05</span><span>Sangtittel kommer</span></li>
+                            <li><span>06</span><span>Sangtittel kommer</span></li>
+                            <li><span>07</span><span>Sangtittel kommer</span></li>
+                            <li><span>08</span><span>Sangtittel kommer</span></li>
+                            <li><span>09</span><span>Sangtittel kommer</span></li>
+                            <li><span>10</span><span>Sangtittel kommer</span></li>
+                        </ol>
+                    </div>
+                </article>
 
-            <a href="10_contact.html">
-                <img src="../images/contact-icon.jpeg" alt="Contact">
-                <span>CONTACT</span>
-            </a>
-
-        </nav>
-
+                <article class="music-volume-card">
+                    <img src="../images/volume2.jpeg" alt="Omslaget til Open hearts &amp; hard lessons">
+                    <div>
+                        <p>Volume II</p>
+                        <h3>Open hearts &amp; hard lessons</h3>
+                        <ol class="track-list" aria-label="Foreløpig sporliste for Open hearts and hard lessons">
+                            <li><span>01</span><span>Sangtittel kommer</span></li>
+                            <li><span>02</span><span>Sangtittel kommer</span></li>
+                            <li><span>03</span><span>Sangtittel kommer</span></li>
+                            <li><span>04</span><span>Sangtittel kommer</span></li>
+                            <li><span>05</span><span>Sangtittel kommer</span></li>
+                            <li><span>06</span><span>Sangtittel kommer</span></li>
+                            <li><span>07</span><span>Sangtittel kommer</span></li>
+                            <li><span>08</span><span>Sangtittel kommer</span></li>
+                            <li><span>09</span><span>Sangtittel kommer</span></li>
+                            <li><span>10</span><span>Sangtittel kommer</span></li>
+                        </ol>
+                    </div>
+                </article>
+            </div>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="10_about.html">Om</a>
+                <a href="10_contact.html">Kontakt</a>
+            </nav>
+        </div>
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
 
 </body>
 

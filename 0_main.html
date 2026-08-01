@@ -4,68 +4,169 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>MaNiAn Productions</title>
+    <meta name="description" content="MaNiAn Productions er Mathias Andersens kreative hjem for bøker, film og TV, musikk, spill, kunst og originale universer.">
+    <title>MaNiAn Productions – Et kreativt hjem</title>
     <link rel="stylesheet" href="css/style.css">
 </head>
 
-<body>
+<body class="home-page">
 
-    <main class="forside">
-
-        <!-- Logo -->
-        <a href="0_main.html">
-            <img src="images/logo.jpeg" alt="MaNiAn Productions logo" class="logo">
+    <header class="site-header">
+        <a href="0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
         </a>
 
-        <!-- Slagord -->
-        <p class="slagord">FROM IMAGINATION TO REALITY</p>
-
-        <!-- Ovrig rad -->
-        <nav class="ikonmeny">
-
-            <a href="pages/11_books.html">
-                <img src="images/book-icon.jpeg" alt="Books">
-                <span>BOOKS</span>
-            </a>
-
-            <a href="pages/12_art.html">
-                <img src="images/art-icon.jpeg" alt="Art">
-                <span>ART</span>
-            </a>
-
-            <a href="pages/13_music.html">
-                <img src="images/music-icon.jpeg" alt="Music">
-                <span>MUSIC</span>
-            </a>
-
-            <a href="pages/14_games.html">
-                <img src="images/game-icon.jpeg" alt="Games">
-                <span>GAMES</span>
-            </a>
-
-            <a href="pages/15_films.html">
-                <img src="images/film-icon.jpeg" alt="Films">
-                <span>FILMS</span>
-            </a>
-
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="pages/10_about.html">Om</a>
+            <a href="pages/10_contact.html">Kontakt</a>
         </nav>
 
-        <!-- Nederste rad -->
-        <nav class="nederste-rad">
-
-            <a href="pages/10_about.html">
-                <img src="images/about-icon.jpeg" alt="About">
-                <span>ABOUT</span>
-            </a>
-
-            <a href="pages/10_contact.html">
-                <img src="images/contact-icon.jpeg" alt="Contact">
-                <span>CONTACT</span>
-            </a>
-
+        <nav class="language-switch" aria-label="Velg språk">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active"
+                role="img" aria-label="Norsk – aktivt språk"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <a href="en/0_main.html" class="language-switch__flag language-switch__flag--gb"
+                aria-label="View this page in English"></a>
         </nav>
+    </header>
+
+    <main>
+        <section class="home-hero" aria-labelledby="hero-title">
+            <ul class="hero-roles" aria-label="Nettsidens tre funksjoner">
+                <li>Offisiell hjemmeside</li>
+                <li>Profesjonell presentasjon</li>
+                <li>Skaperportefølje</li>
+            </ul>
+
+            <img src="images/logo-transparent.png" alt="MaNiAn Productions" class="hero-logo">
+
+            <div class="hero-copy">
+                <h1 id="hero-title">Der små idéer får vokse til store universer.</h1>
+                <p>
+                    MaNiAn Productions samler bøker, film og TV, musikk, spill,
+                    kunst og originale verdener skapt av Mathias Andersen.
+                </p>
+
+                <ul class="hero-disciplines" aria-label="Kreative fagområder">
+                    <li>Bøker</li>
+                    <li>Film &amp; TV</li>
+                    <li>Musikk</li>
+                    <li>Spill</li>
+                    <li>Kunst</li>
+                    <li>Universer</li>
+                </ul>
+
+            </div>
+        </section>
+
+        <section class="home-section" id="fagomrader" aria-labelledby="door-heading">
+            <h2 class="door-intro" id="door-heading">Seks innganger. Ett kreativt hjem.</h2>
+
+            <div class="category-grid">
+                <a href="pages/11_books.html" class="category-card" aria-label="Utforsk Bøker">
+                    <div class="door-reveal">
+                        <span>Utforsk</span>
+                        <strong>Bøker</strong>
+                        <b aria-hidden="true">→</b>
+                    </div>
+                    <div class="category-door">
+                        <span class="door-number">01</span>
+                        <img src="images/book-icon.jpeg" alt="">
+                        <h3>Bøker</h3>
+                        <i class="door-handle" aria-hidden="true"></i>
+                    </div>
+                </a>
+
+                <a href="pages/15_films.html" class="category-card" aria-label="Utforsk Film og TV">
+                    <div class="door-reveal">
+                        <span>Utforsk</span>
+                        <strong>Film &amp; TV</strong>
+                        <b aria-hidden="true">→</b>
+                    </div>
+                    <div class="category-door">
+                        <span class="door-number">02</span>
+                        <img src="images/film-icon.jpeg" alt="">
+                        <h3>Film &amp; TV</h3>
+                        <i class="door-handle" aria-hidden="true"></i>
+                    </div>
+                </a>
+
+                <a href="pages/13_music.html" class="category-card" aria-label="Utforsk Musikk">
+                    <div class="door-reveal">
+                        <span>Utforsk</span>
+                        <strong>Musikk</strong>
+                        <b aria-hidden="true">→</b>
+                    </div>
+                    <div class="category-door">
+                        <span class="door-number">03</span>
+                        <img src="images/music-icon.jpeg" alt="">
+                        <h3>Musikk</h3>
+                        <i class="door-handle" aria-hidden="true"></i>
+                    </div>
+                </a>
+
+                <a href="pages/14_games.html" class="category-card" aria-label="Utforsk Spill">
+                    <div class="door-reveal">
+                        <span>Utforsk</span>
+                        <strong>Spill</strong>
+                        <b aria-hidden="true">→</b>
+                    </div>
+                    <div class="category-door">
+                        <span class="door-number">04</span>
+                        <img src="images/game-icon.jpeg" alt="">
+                        <h3>Spill</h3>
+                        <i class="door-handle" aria-hidden="true"></i>
+                    </div>
+                </a>
+
+                <a href="pages/12_art.html" class="category-card" aria-label="Utforsk Kunst">
+                    <div class="door-reveal">
+                        <span>Utforsk</span>
+                        <strong>Kunst</strong>
+                        <b aria-hidden="true">→</b>
+                    </div>
+                    <div class="category-door">
+                        <span class="door-number">05</span>
+                        <img src="images/art-icon.jpeg" alt="">
+                        <h3>Kunst</h3>
+                        <i class="door-handle" aria-hidden="true"></i>
+                    </div>
+                </a>
+
+                <a href="pages/16_universes.html" class="category-card" aria-label="Utforsk Universer">
+                    <div class="door-reveal">
+                        <span>Utforsk</span>
+                        <strong>Universer</strong>
+                        <b aria-hidden="true">→</b>
+                    </div>
+                    <div class="category-door">
+                        <span class="door-number">06</span>
+                        <div class="future-icon" aria-hidden="true"><i></i></div>
+                        <h3>Universer</h3>
+                        <i class="door-handle" aria-hidden="true"></i>
+                    </div>
+                </a>
+            </div>
+        </section>
 
     </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="pages/10_about.html">Om</a>
+                <a href="pages/10_contact.html">Kontakt</a>
+            </nav>
+        </div>
+
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
 
 </body>
 

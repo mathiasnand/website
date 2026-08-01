@@ -2,31 +2,103 @@
 <html lang="no">
 
 <head>
-	<link rel="stylesheet" href="../css/style.css">
-	<meta charset="UTF-8">
-	<title>Skyggearv | MaNiAn Productions</title>
-
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Skyggearv – et historisk mysterium av Mathias Andersen.">
+    <title>Skyggearv – MaNiAn Productions</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body class="home-page book-detail-page">
 
-	<h1>Skyggearv</h1>
+    <header class="site-header">
+        <a href="../0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
+        </a>
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="10_about.html">Om</a>
+            <a href="10_contact.html">Kontakt</a>
+        </nav>
+        <button class="language-switch" type="button" title="Engelsk versjon kommer senere"
+            aria-label="Bytt fra norsk til engelsk – engelsk versjon kommer senere">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active" aria-hidden="true"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <span class="language-switch__flag language-switch__flag--gb" aria-hidden="true"></span>
+        </button>
+    </header>
 
-	<p>Historisk mysterium av Mathias Andersen</p>
+    <main class="book-detail-main">
+        <a href="11_books.html" class="about-back">
+            <span aria-hidden="true">←</span> Tilbake til Bøker
+        </a>
 
-	<p>En historie som strekker seg over to tidslinjer, <br>
-		hvor en gammel hemmelighet kaster lange skygger inn i nåtiden.
-	</p>
+        <article class="book-detail">
+            <div class="book-detail__cover">
+                <img src="../images/skyggearv.png" alt="Omslaget til Skyggearv">
+            </div>
 
-	<p>Fortid og nåtid flettes sammen i en gåte <br>
-		som venter på å bli løst.
-	</p>
+            <div class="book-detail__content">
+                <div class="book-detail__meta">
+                    <span>Historisk mysterium</span>
+                    <span>Under utvikling</span>
+                </div>
 
-	<img src="../images/skyggearv.png" alt="Bokomslag">
+                <h1>Skyggearv</h1>
+                <p class="book-detail__author">Av Mathias Andersen</p>
 
-	<p>
-		<a href="11_books.html" class="back-button">← Back to Books</a>
-	</p>
+                <p class="book-detail__lead">
+                    Noen hemmeligheter<br>
+                    dør aldri.
+                </p>
+
+                <div class="book-detail__facts">
+                    <div>
+                        <span>Originalspråk</span>
+                        <strong>Norsk</strong>
+                    </div>
+                    <div>
+                        <span>Fortellerstruktur</span>
+                        <strong>To tidslinjer</strong>
+                    </div>
+                    <div>
+                        <span>Format</span>
+                        <strong>Roman</strong>
+                    </div>
+                </div>
+
+                <section class="book-detail__blurb" aria-labelledby="skyggearv-blurb-title">
+                    <p class="section-kicker">Om boken</p>
+                    <h2 id="skyggearv-blurb-title">Fortiden kaster lange skygger</h2>
+                    <p>
+                        En historie som strekker seg over to tidslinjer, hvor en gammel
+                        hemmelighet kaster lange skygger inn i nåtiden.
+                    </p>
+                    <p>
+                        Fortid og nåtid flettes sammen i en gåte som venter på å bli løst.
+                    </p>
+                </section>
+
+                <p class="book-detail__note">
+                    Mer informasjon om prosjektet publiseres etter hvert som romanen utvikles.
+                </p>
+            </div>
+        </article>
+    </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="10_about.html">Om</a>
+                <a href="10_contact.html">Kontakt</a>
+            </nav>
+        </div>
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
 
 </body>
 

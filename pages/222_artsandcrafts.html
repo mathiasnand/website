@@ -2,153 +2,61 @@
 <html lang="no">
 
 <head>
-    <link rel="stylesheet" href="../css/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Arts &amp; Crafts | MaNiAn Productions</title>
+    <meta name="description" content="Kunst og håndverk fra MaNiAn Productions.">
+    <title>Kunst og håndverk – MaNiAn Productions</title>
+    <link rel="stylesheet" href="../css/style.css">
 </head>
 
-<body>
+<body class="home-page craft-page">
 
-    <main class="forside">
+    <header class="site-header">
+        <a href="../0_main.html" class="brand-link" aria-label="MaNiAn Productions – forsiden">
+            <span>MaNiAn Productions</span>
+        </a>
+        <nav class="top-nav" aria-label="Hovedmeny">
+            <a href="10_about.html">Om</a>
+            <a href="10_contact.html">Kontakt</a>
+        </nav>
+        <div class="language-switch" aria-label="Velg språk">
+            <span class="language-switch__flag language-switch__flag--no language-switch__flag--active" aria-hidden="true"></span>
+            <span class="language-switch__divider" aria-hidden="true"></span>
+            <a href="../en/pages/222_artsandcrafts.html" class="language-switch__flag language-switch__flag--gb"
+                aria-label="View this page in English"></a>
+        </div>
+    </header>
 
-        <a href="../0_main.html">
-            <img src="../images/logo.jpeg" alt="MaNiAn Productions logo" class="logo">
+    <main class="craft-main">
+        <a href="12_art.html" class="about-back">
+            <span aria-hidden="true">←</span> Tilbake til Kunst
         </a>
 
-        <h1>Arts &amp; Crafts</h1>
-        <p>Creative works by Mathias Andersen</p>
-        <p>Handmade pieces, sketches, and visual experiments.<br>Every piece is a journey into creativity.</p>
-
-        <div class="art-subgrid">
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 1</span>
-                </div>
-                <h2>Piece 1</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 2</span>
-                </div>
-                <h2>Piece 2</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 3</span>
-                </div>
-                <h2>Piece 3</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 4</span>
-                </div>
-                <h2>Piece 4</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 5</span>
-                </div>
-                <h2>Piece 5</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 6</span>
-                </div>
-                <h2>Piece 6</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 7</span>
-                </div>
-                <h2>Piece 7</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 8</span>
-                </div>
-                <h2>Piece 8</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 9</span>
-                </div>
-                <h2>Piece 9</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 10</span>
-                </div>
-                <h2>Piece 10</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 11</span>
-                </div>
-                <h2>Piece 11</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 12</span>
-                </div>
-                <h2>Piece 12</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 13</span>
-                </div>
-                <h2>Piece 13</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 14</span>
-                </div>
-                <h2>Piece 14</h2>
-                <p>Description</p>
-            </a>
-
-            <a href="#" class="art-card">
-                <div class="placeholder-cover">
-                    <span>Piece 15</span>
-                </div>
-                <h2>Piece 15</h2>
-                <p>Description</p>
-            </a>
-
-        </div>
-
-        <p>
-            <a href="12_art.html" class="back-button">← Back to Art</a>
-        </p>
-
+        <section class="craft-intro" aria-labelledby="craft-title">
+            <p class="section-kicker">Kunst · Skapende arbeid</p>
+            <h1 id="craft-title">Kunst og håndverk</h1>
+            <p>
+                Håndlagde arbeider og kreative eksperimenter får plass her
+                når de er klare for å møte verden.
+            </p>
+            <span class="craft-status">Samlingen er under utvikling</span>
+        </section>
     </main>
+
+    <footer class="site-footer">
+        <div>
+            <strong>MaNiAn Productions</strong>
+            <p>Et kreativt hjem der idéer får vokse.</p>
+        </div>
+        <div class="footer-navigation">
+            <span>Mer om MaNiAn</span>
+            <nav aria-label="Om og kontakt">
+                <a href="10_about.html">Om</a>
+                <a href="10_contact.html">Kontakt</a>
+            </nav>
+        </div>
+        <p class="copyright">© 2026 MaNiAn Productions</p>
+    </footer>
 
 </body>
 
